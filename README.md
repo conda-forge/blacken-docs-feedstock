@@ -3,11 +3,11 @@ About blacken-docs-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/blacken-docs-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/asottile/blacken-docs
+Home: https://pypi.org/project/blacken-docs/
 
 Package license: MIT
 
-Summary: Run `black` on python code blocks in documentation files
+Summary: Run Black on Python code blocks in documentation files.
 
 Current build status
 ====================
